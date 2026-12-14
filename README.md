@@ -96,9 +96,6 @@ NEXT_PUBLIC_SUPABASE_URL=https://your-project.supabase.co
 NEXT_PUBLIC_SUPABASE_ANON_KEY=your_supabase_anon_key_here
 SUPABASE_SECRET_KEY=your_supabase_secret_key_here
 
-# Arc Testnet RPC (optional)
-# BORROW_RPC_URL=
-
 # Optional — defaults to 3000 via `next dev`/`next start`
 PORT=
 ```
@@ -110,7 +107,6 @@ PORT=
 | `NEXT_PUBLIC_CIRCLE_APP_ID` | Public | Circle app ID used by the W3S PIN/passkey widget in the browser. Issued alongside the API key in Circle's console. |
 | `NEXT_PUBLIC_SUPABASE_URL`, `NEXT_PUBLIC_SUPABASE_ANON_KEY` | Public | Supabase project URL and publishable key. Row level security scopes every read to the signed-in user. |
 | `SUPABASE_SECRET_KEY` | Server-side, secret | Supabase secret key. Only used by `/api/wallet-accounts/sync` to save the user's wallet: users can no longer write `wallet_accounts` themselves. Locally, `supabase status -o env` prints it as `SECRET_KEY`. |
-| `BORROW_RPC_URL` | Server-side | Optional. Arc Testnet RPC override — Borrow Kit defaults to a public RPC. |
 | `PORT` | N/A | Optional. Defaults to `3000` via `next dev`/`next start`. |
 
 ## Available Scripts
